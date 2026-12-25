@@ -32,7 +32,7 @@ Cada pantalla es una ventana de Swing en [`src/main/java/poo`](src/main/java/poo
 
 ## Estado
 
-Se conserva como punto de partida y ya no recibe cambios; la versión actual es [audi-disc](https://github.com/cesarveraa/audi-disc). No tiene usuarios ni permisos, y varias consultas se arman juntando texto.
+Se conserva como punto de partida y ya no recibe cambios; le siguió [audi-disc-app](https://github.com/cesarveraa/audi-disc-app). No tiene usuarios ni permisos, y varias consultas se arman juntando texto.
 
 ## Contacto
 
