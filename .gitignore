@@ -1,0 +1,6 @@
+target/
+*.pdf
+.classpath
+.project
+.settings/
+.idea/
